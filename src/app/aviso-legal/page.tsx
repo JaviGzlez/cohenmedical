@@ -1,0 +1,11 @@
+import Legal from "@/components/Legal";
+
+export const metadata = { title: "Aviso legal", robots: { index: false } };
+
+export default function Page() {
+  return (
+    <Legal title="Aviso legal.">
+      <p>[Texto legal pendiente. Debe redactarlo o revisarlo el asesor legal de Cohen Medical: razón social, CIF, domicilio, registro mercantil, responsable del tratamiento, finalidades, plazos y derechos.]</p>
+    </Legal>
+  );
+}
